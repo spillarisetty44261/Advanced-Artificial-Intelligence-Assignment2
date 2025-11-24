@@ -1,0 +1,5 @@
+Django==5.2.8
+ChatterBot==1.2.8
+chatterbot-corpus==1.2.2
+sqlalchemy
+pytz
